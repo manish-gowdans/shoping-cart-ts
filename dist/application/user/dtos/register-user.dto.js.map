@@ -1,0 +1,1 @@
+{"version":3,"file":"register-user.dto.js","sourceRoot":"","sources":["../../../../src/application/user/dtos/register-user.dto.ts"],"names":[],"mappings":"","sourcesContent":["export interface RegisterUserDto\n{\n    email: string;\n    passwordHash: string;\n    firstName: string;\n    lastName?: string;\n}"]}

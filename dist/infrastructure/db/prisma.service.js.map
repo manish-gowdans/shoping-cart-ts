@@ -1,0 +1,1 @@
+{"version":3,"file":"prisma.service.js","sourceRoot":"","sources":["../../../src/infrastructure/db/prisma.service.ts"],"names":[],"mappings":";;;AAAA,2CAA8C;AAEjC,QAAA,MAAM,GAAG,IAAI,qBAAY,EAAE,CAAC","sourcesContent":["import { PrismaClient } from \"@prisma/client\";\n\nexport const prisma = new PrismaClient();"]}

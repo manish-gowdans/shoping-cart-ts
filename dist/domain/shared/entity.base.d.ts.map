@@ -1,0 +1,1 @@
+{"version":3,"file":"entity.base.d.ts","sourceRoot":"","sources":["../../../src/domain/shared/entity.base.ts"],"names":[],"mappings":"AAEA,8BAAsB,MAAM,CAAC,CAAC;IAE1B,SAAgB,GAAG,EAAE,MAAM,CAAC;IAC5B,SAAgB,KAAK,EAAE,CAAC,CAAC;gBAEb,KAAK,EAAE,CAAC,EAAE,EAAE,CAAC,EAAE,MAAM;IAM1B,MAAM,CAAC,MAAM,CAAC,EAAE,MAAM,CAAC,CAAC,CAAC,GAAG,OAAO;CAU7C"}
